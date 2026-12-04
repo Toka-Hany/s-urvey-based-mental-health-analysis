@@ -26,11 +26,11 @@ An interactive Power BI dashboard built on a custom survey of 1,167 respondents 
 
 ## Dashboard Preview
 
-![Mental Health Survey Dashboard - Overview](IMAGES/Screenshot%202026-11-29%20213936.png)
+![Mental Health Survey Dashboard - Overview](images/Screenshot%202026-11-29%20213936.png)
 
-![Mental Health Survey Dashboard - Analysis Page 1](IMAGES/Screenshot%202026-11-29%20213920.png)
+![Mental Health Survey Dashboard - Analysis Page 1](images/Screenshot%202026-11-29%20213920.png)
 
-![Mental Health Survey Dashboard - Analysis Page 2](IMAGES/Screenshot%202026-11-29%20213851.png)
+![Mental Health Survey Dashboard - Analysis Page 2](images/Screenshot%202026-11-29%20213851.png)
 
 ## Data Cleaning & Preparation
 - Collected 1,167 responses through a Google Forms survey, synced to Google Sheets.
